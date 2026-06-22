@@ -1,0 +1,19 @@
+{
+  "_comment": "Public template. Copy to config.local.json (gitignored) and fill in. See docs/adr/0004-local-library-and-config.md",
+  "emoteLibraryPath": "C:/path/to/your/local/emotes",
+  "defaultVoiceProfile": "warm-personal",
+  "signatures": {
+    "warm-personal": {
+      "signOffStyle": "casual",
+      "block": "<your personal sign-off / name>"
+    },
+    "friendly-business": {
+      "signOffStyle": "professional-warm",
+      "block": "<name>\n<title / company>\n<contact>"
+    },
+    "formal-business": {
+      "signOffStyle": "formal",
+      "block": "<full name>\n<title>\n<company>\n<phone> | <email>"
+    }
+  }
+}

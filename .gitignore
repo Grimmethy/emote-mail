@@ -1,0 +1,39 @@
+# ── Privacy boundary (see docs/adr/0004-local-library-and-config.md) ──────────
+# Personal images and personal config MUST NEVER be committed. These patterns are
+# a safety property, not a convenience. Real files use the *.local.* convention;
+# *.example files are the public, committed templates.
+
+# Emote library images — the author's personal avatar set stays local.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+
+# Real private config (signatures, contact, library path, real character sheet).
+config/*.local.*
+config/*.local
+prompts/character-sheet.local.md
+
+# Generated email outputs.
+*.eml
+out/
+*.html
+# ...but keep any committed HTML templates/examples explicit:
+!**/*.template.html
+!**/*.example.html
+
+# ── Tooling cruft ────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
