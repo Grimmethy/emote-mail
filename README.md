@@ -122,7 +122,7 @@ emote-mail/
 ├── SKILL.md                  # the Claude Code skill definition
 ├── prompts/
 │   ├── character-sheet.example.md   # swappable avatar description
-│   └── emotes/                      # ~24 image prompts, one per tag
+│   └── emote-prompts.md             # ~24 image prompts (one per tag)
 ├── voices/                   # voice profile constraint blocks
 ├── templates/                # Quick Note / Standard / Proposal contracts
 ├── config/
