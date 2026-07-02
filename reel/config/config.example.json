@@ -1,0 +1,11 @@
+{
+  "_comment": "Public template. Copy to config.local.json (gitignored) and fill in. See docs/adr/ for the reasoning behind these knobs. Secrets (API keys, tokens) do NOT go here — they belong in GitHub Actions repository secrets, listed in README.md.",
+  "vaultLookbackDays": 14,
+  "ideaCandidateCount": 4,
+  "postingTimeUTC": "13:00",
+  "didVoiceId": "<voice id from D-ID's GET /voices>",
+  "instagramCaption": {
+    "template": "<idea.title>\n\n<idea.hook>",
+    "hashtagBlock": "#caricature #animatedavatar #dailyvideo"
+  }
+}

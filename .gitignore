@@ -16,6 +16,11 @@ config/*.local.*
 config/*.local
 prompts/character-sheet.local.md
 
+# reel/ private config (vault paths, real caricature character sheet).
+reel/config/*.local.*
+reel/config/*.local
+reel/prompts/caricature-character-sheet.local.md
+
 # Generated email outputs.
 *.eml
 out/
